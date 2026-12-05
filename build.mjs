@@ -13,8 +13,6 @@ const icons = {
   spark: '<path d="M12 2c0 6-2 8-8 8 6 0 8 2 8 8 0-6 2-8 8-8-6 0-8-2-8-8Zm7 14v6m-3-3h6M5 3v4M3 5h4"/>',
   data: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>',
   git: '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 7v10m0-4h5a7 7 0 0 0 7-5"/>',
-  cards: '<rect x="9" y="4" width="10" height="16" rx="2"/><path d="m8 6-3.5 1A2 2 0 0 0 3 9.5l2.5 9.8A2 2 0 0 0 8 21l2-.6m4-13v9m-3-4.5h6"/>',
-  chart: '<path d="M3 3v18h18m-15-5 5-5 4 2 6-7M6 8h2m3-2h2"/>',
   search: '<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7 10h6m-3-3v6"/>',
   check: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 2 2 5-5m-7 8h8"/>',
   nodes: '<circle cx="4" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="20" cy="12" r="2"/><path d="m6 11 4-5m-4 7 4 5m4-12 4 5m-4 7 4-5M12 7v10"/>',
@@ -23,6 +21,9 @@ const icons = {
   cap: '<path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c0 4 12 4 12 0v-5m4-2v6"/>',
   globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
   chevron: '<path d="m6 9 6 6 6-6"/>',
+  download: '<path d="M12 3v12m-4-4 4 4 4-4M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>',
+  expand: '<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',
+  close: '<path d="m6 6 12 12M18 6 6 18"/>',
 };
 
 const icon = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]}</svg>`;
@@ -39,6 +40,24 @@ function render(language) {
   const tags = (values) => `<ul class="tags">${values.map((value) => `<li>${t(value)}</li>`).join('')}</ul>`;
   const heading = (label, title) => `<div class="section-heading"><p class="eyebrow">${t(label)}</p><h2>${t(title)}</h2></div>`;
   const social = (name, url) => `<a class="social-icon" href="${url}" aria-label="${name}">${icon(name.toLowerCase())}</a>`;
+  const resume = `<a class="button secondary resume-download" href="${base}assets/curriculo-ana-carolina-sa.pdf" download="curriculo-ana-carolina-sa.pdf" aria-label="${t(copy.resumeLabel)}">${icon('download')}${t(copy.downloadResume)}</a>`;
+
+  function projectArt(project) {
+    if (!project.thumbnail) {
+      return `<div class="project-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph">${icon(project.icon)}</div></div>`;
+    }
+    const { file, width, height, alt } = project.thumbnail;
+    return `<a class="project-preview" href="${base}assets/${file}" data-preview="${t(project.title)}" aria-label="${t(copy.enlargePreview)} · ${t(project.title)}">
+      <img src="${base}assets/${file}" width="${width}" height="${height}" loading="lazy" alt="${t(alt)}">
+      <span class="preview-icon">${icon('expand')}</span>
+    </a>`;
+  }
+
+  function projectLink(project) {
+    const url = project.liveUrl ?? project.url;
+    const label = project.liveUrl ? copy.openProject : copy.code;
+    return `<a class="text-link" href="${url}">${icon(project.liveUrl ? 'globe' : 'github')}${t(label)}<span class="visually-hidden"> · ${t(project.title)}</span></a>`;
+  }
 
   return `<!DOCTYPE html>
 <html lang="${locale}">
@@ -90,7 +109,8 @@ function render(language) {
           <p class="hero-description">${t(copy.hero)}</p>
           <div class="hero-actions">
             <a class="button primary" href="#projetos">${t(copy.viewProjects)}</a>
-            <a class="button secondary" href="#contato">${t(copy.getInTouch)}</a>
+            ${resume}
+            <a class="quiet-link" href="#contato">${t(copy.getInTouch)}</a>
           </div>
           <div class="hero-meta">
             <span class="location">${icon('pin')} Rio de Janeiro, BR</span>
@@ -101,9 +121,9 @@ function render(language) {
         </div>
         <figure class="portrait">
           <div class="portrait-frame">
-            <img src="${base}assets/ana-carolina.webp" width="900" height="900" fetchpriority="high" alt="${t(copy.photo)}">
+            <img src="${base}assets/ana-carolina.webp" width="616" height="626" fetchpriority="high" alt="${t(copy.photo)}">
           </div>
-          <span class="portrait-spark" aria-hidden="true">✳</span>
+          <span class="portrait-spark" aria-hidden="true">${icon('spark')}</span>
         </figure>
       </div>
     </section>
@@ -131,8 +151,8 @@ function render(language) {
       <div class="wrap">
         ${heading(copy.work, copy.workTitle)}
         <div class="timeline">
-          ${experience.map((job, position) => `<article class="job">
-            <span class="job-mark ${position === 0 ? 'current' : ''}" aria-hidden="true">${job.initials}</span>
+          ${experience.map((job) => `<article class="job">
+            <span class="job-mark"><img src="${base}assets/${job.logo}" alt="" width="76" height="40" loading="lazy"></span>
             <div>
               <div class="job-meta"><h3>${job.company}</h3><span class="mono">${t(job.dates)}</span></div>
               <p class="job-role">${t(job.role)}</p>
@@ -156,14 +176,14 @@ function render(language) {
           ${Object.entries(projectCategories).map(([key, label]) => `<button type="button" data-filter="${key}" aria-pressed="${key === 'all'}">${t(label)}</button>`).join('')}
         </div>
         <div class="projects-grid">
-          ${projects.map((project) => `<article class="project" data-category="${project.category}">
-            <div class="project-art art-${project.key}" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph">${icon(project.icon)}</div></div>
+          ${projects.map((project) => `<article class="project${project.thumbnail ? ' featured-project' : ''}" data-category="${project.category}">
+            ${projectArt(project)}
             <div class="project-body">
               <p class="mono project-note">${t(project.note)}</p>
               <h3>${t(project.title)}</h3>
               <p class="project-description">${t(project.description)}</p>
               ${tags(project.stack)}
-              ${project.url ? `<a class="text-link" href="${project.url}">${icon('github')}${t(copy.code)}<span class="visually-hidden"> · ${t(project.title)}</span></a>` : ''}
+              ${projectLink(project)}
             </div>
           </article>`).join('')}
         </div>
@@ -187,10 +207,18 @@ function render(language) {
         <div class="contact-actions">
           <a class="button primary" href="mailto:${profile.email}">${icon('mail')}${t(copy.email)}</a>
           <a class="button secondary" href="${profile.linkedin}">${icon('linkedin')} LinkedIn</a>
+          ${resume}
         </div>
       </div>
     </section>
   </main>
+  <dialog class="preview-dialog" aria-labelledby="preview-title">
+    <div class="preview-header">
+      <h2 id="preview-title"></h2>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="${t(copy.closePreview)}">${icon('close')}</button></form>
+    </div>
+    <img alt="">
+  </dialog>
   <footer>
     <div class="wrap footer-inner">
       <span class="footer-signature"><span class="brand-mark" aria-hidden="true">ac<span>.</span></span> Ana Carolina Sá</span>

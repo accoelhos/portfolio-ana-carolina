@@ -71,6 +71,21 @@ filters.addEventListener('click', (event) => {
   for (const project of projects) project.hidden = category !== 'all' && project.dataset.category !== category;
 });
 
+const preview = document.querySelector('.preview-dialog');
+const previewTitle = document.querySelector('#preview-title');
+const previewImage = preview.querySelector('img');
+
+for (const link of document.querySelectorAll('[data-preview]')) {
+  link.addEventListener('click', (event) => {
+    if (!preview.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    previewTitle.textContent = link.dataset.preview;
+    previewImage.alt = link.querySelector('img').alt;
+    previewImage.src = link.href;
+    preview.showModal();
+  });
+}
+
 const navLinks = [...navigation.querySelectorAll('a')];
 const sections = navLinks.map((link) => document.getElementById(link.hash.slice(1)));
 let scheduled = false;

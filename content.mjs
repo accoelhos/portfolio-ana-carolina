@@ -6,17 +6,18 @@ export const profile = {
 };
 
 export const skills = [
-  { icon: 'server', title: ['Back-end', 'Back end'], items: ['Java', 'Spring Boot', 'Python', 'Flask', ['APIs REST', 'REST APIs'], ['Microsserviços', 'Microservices'], ['Integração entre serviços', 'Service integration']] },
-  { icon: 'layout', title: ['Front-end', 'Front end'], items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Dashboards', ['Interfaces responsivas', 'Responsive interfaces']] },
-  { icon: 'spark', title: ['IA generativa', 'Generative AI'], items: ['LLMs', ['Agentes de IA', 'AI agents'], 'Claude', 'Codex', 'MCP', ['Desenvolvimento assistido por IA', 'AI-assisted development']] },
-  { icon: 'data', title: ['Dados e automação', 'Data & automation'], items: ['SQL', ['Bancos relacionais', 'Relational databases'], 'JSON', 'Power BI', 'Excel', 'VBA', 'Web scraping'] },
-  { icon: 'git', title: ['Engenharia', 'Engineering'], items: ['Git', 'GitHub', 'GitLab', 'Debugging', ['Análise de causa raiz', 'Root cause analysis'], ['Refatoração', 'Refactoring'], 'Scrum', 'Kanban'] },
+  { icon: 'server', title: ['Back-end', 'Back end'], items: ['Java', 'Spring Boot', 'Node.js', 'Express', 'Python', 'Flask', ['APIs REST', 'REST APIs'], 'Spring Security', 'JPA / Hibernate'] },
+  { icon: 'layout', title: ['Front-end', 'Front end'], items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Vite', 'React Router', 'Zustand', ['Interfaces responsivas', 'Responsive interfaces'], 'Dashboards'] },
+  { icon: 'nodes', title: ['Arquitetura e mensageria', 'Architecture & messaging'], items: [['Microsserviços', 'Microservices'], 'RabbitMQ', ['Filas de mensagens', 'Message queues'], ['Processamento assíncrono', 'Asynchronous processing'], ['Integração entre serviços', 'Service integration'], ['Arquitetura em camadas', 'Layered architecture']] },
+  { icon: 'spark', title: ['IA aplicada', 'Applied AI'], items: ['LLMs', ['Agentes de IA', 'AI agents'], 'Claude', 'Codex', 'MCP', 'Expectiminimax', 'Monte Carlo Tree Search', ['Simulação em lote', 'Batch simulation'], ['Desenvolvimento assistido por IA', 'AI-assisted development']] },
+  { icon: 'data', title: ['Dados e automação', 'Data & automation'], items: ['SQL', 'PostgreSQL', 'Supabase', 'Row Level Security', 'Firebase Authentication', 'Web scraping', 'Beautiful Soup', 'Selenium', 'pandas', 'JSON', 'Power BI', 'Excel', 'VBA'] },
+  { icon: 'git', title: ['Engenharia', 'Engineering'], items: ['Git', 'GitHub', 'GitLab', 'Vercel', 'GitHub Pages', 'Playwright', ['Testes automatizados', 'Automated testing'], 'Debugging', ['Análise de causa raiz', 'Root cause analysis'], ['Refatoração', 'Refactoring'], 'Scrum', 'Kanban'] },
 ];
 
 export const experience = [
   {
     company: 'Globo',
-    initials: 'g',
+    logo: 'globo.svg',
     dates: ['Mai 2025 – Atual', 'May 2025 – Present'],
     role: ['Estagiária em Desenvolvimento de Software Full Stack', 'Full-Stack Software Engineering Intern'],
     summary: [
@@ -34,7 +35,7 @@ export const experience = [
   },
   {
     company: 'BNDES',
-    initials: 'B',
+    logo: 'bndes.svg',
     dates: ['Jun 2024 – Abr 2025', 'Jun 2024 – Apr 2025'],
     role: ['Estagiária em Análise de Sistemas', 'Systems Analysis Intern'],
     summary: [
@@ -60,38 +61,41 @@ export const projectCategories = {
 
 export const projects = [
   {
-    key: 'hanafuda', category: 'research', icon: 'cards',
-    title: ['IA aplicada ao Hanafuda', 'AI for Hanafuda'],
+    category: 'research',
+    title: ['Tsuki · IA aplicada ao Hanafuda', 'Tsuki · AI for Hanafuda'],
     note: ['TCC e iniciação científica', 'Capstone and undergraduate research'],
-    description: ['Plataforma para executar, comparar e avaliar algoritmos de IA em partidas de Hanafuda. O Spring Boot expõe o motor e os agentes via API REST, e a interface visualiza decisões em tempo real.', 'A full-stack platform to run, compare, and evaluate AI algorithms in Hanafuda matches. Spring Boot exposes the game engine and agents through a REST API, while the interface displays decisions in real time.'],
-    stack: ['Java', 'Spring Boot', 'REST'],
-    url: 'https://github.com/accoelhos/hanafuda',
+    description: ['Ambiente de pesquisa com partidas de Hanafuda, simulações em lote e visualização das decisões dos agentes. Compara Random, Greedy, Expectiminimax e Monte Carlo Tree Search.', 'A research environment with Hanafuda matches, batch simulations, and visualizations of agent decisions. It compares Random, Greedy, Expectiminimax, and Monte Carlo Tree Search.'],
+    stack: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Spring Security', 'JPA / Hibernate', 'Zustand'],
+    thumbnail: { file: 'tsuki.webp', width: 1300, height: 748, alt: ['Mesa do Tsuki com cartas de Hanafuda e painel de decisões da IA', 'Tsuki game board with Hanafuda cards and an AI decision panel'] },
+    liveUrl: 'https://tsuki-hanafuda.vercel.app',
   },
   {
-    key: 'finance', category: 'personal', icon: 'chart',
+    category: 'personal',
     title: 'Quatro Ronrons',
     note: ['Dashboard financeiro', 'Personal finance dashboard'],
-    description: ['Painel de orçamento compartilhado com compras parceladas, despesas recorrentes, acertos, filtros e exportação CSV. Usa autenticação e persistência no Supabase.', 'A shared budgeting dashboard with installments, recurring expenses, settlements, filters, and CSV export. Authentication and persistence run on Supabase.'],
-    stack: ['React', 'Vite', 'Supabase', 'SQL'],
+    description: ['Painel de orçamento compartilhado com parcelas, recorrências, acertos e exportação CSV. Usa autenticação no Supabase e políticas de acesso por linha no PostgreSQL para isolar os dados de cada espaço.', 'A shared budgeting dashboard with installments, recurring expenses, settlements, and CSV export. Supabase handles authentication, and PostgreSQL row-level security isolates each workspace’s data.'],
+    stack: ['React', 'Vite', 'Supabase', 'PostgreSQL', 'Row Level Security', 'Playwright', 'Vercel'],
+    thumbnail: { file: 'quatro-ronrons.webp', width: 1281, height: 820, alt: ['Painel do Quatro Ronrons com orçamento e lançamentos fictícios', 'Quatro Ronrons dashboard with a budget and fictional transactions'] },
+    liveUrl: 'https://quatro-ronrons.vercel.app',
   },
   {
-    key: 'issues', category: 'extension', icon: 'search',
+    category: 'extension', icon: 'search',
     title: ['Portal de Special Issues', 'Special Issues Portal'],
     note: ['Projeto de extensão', 'University outreach project'],
-    description: ['Portal que agrega chamadas de edições especiais em computação de várias fontes usando web scraping em Python e um back-end em Flask.', 'A portal that gathers calls for computer science special issues from multiple sources using Python web scraping and a Flask back end.'],
-    stack: ['Python', 'Flask', 'HTML', 'CSS'],
+    description: ['Portal que agrega chamadas de edições especiais em computação. Usei Selenium e Beautiful Soup na coleta web, pandas no tratamento dos dados e Flask no back-end.', 'A portal that aggregates calls for computer science special issues. I used Selenium and Beautiful Soup for web scraping, pandas for data processing, and Flask for the back end.'],
+    stack: ['Python', 'Flask', 'Web scraping', 'Beautiful Soup', 'Selenium', 'pandas'],
     url: 'https://github.com/accoelhos/Projeto_SpecialIssues',
   },
   {
-    key: 'quiz', category: 'personal', icon: 'check',
+    category: 'personal', icon: 'check',
     title: ['Quiz de Gestão de Pessoas', 'People Management Quiz'],
     note: ['Aplicação interativa', 'Interactive application'],
     description: ['Quiz desenvolvido de ponta a ponta, incluindo interface, regras de negócio, modelagem de dados e integrações. Usei Codex para apoiar a implementação e a depuração.', 'An end-to-end quiz application covering the interface, business rules, data modeling, and integrations. I used Codex to support implementation and debugging.'],
-    stack: ['JavaScript', 'Codex'],
+    stack: ['Node.js', 'Express', 'React', 'Vite', 'Playwright', 'Codex'],
     url: 'https://github.com/accoelhos/Quiz_Gestao_Pessoas',
   },
   {
-    key: 'neural', category: 'study', icon: 'nodes',
+    category: 'study', icon: 'nodes',
     title: ['Redes neurais e backpropagation', 'Neural networks and backpropagation'],
     note: ['Inteligência computacional', 'Computational intelligence'],
     description: ['Trabalho acadêmico em Python sobre redes neurais e aprendizado via retropropagação.', 'An academic Python project exploring neural networks and learning through backpropagation.'],
@@ -99,7 +103,7 @@ export const projects = [
     url: 'https://github.com/accoelhos/inteligencia-computacional-backpropagation',
   },
   {
-    key: 'android', category: 'study', icon: 'phone',
+    category: 'study', icon: 'phone',
     title: ['Estudos em Android', 'Android studies'],
     note: ['Desenvolvimento móvel', 'Mobile development'],
     description: ['Coleção de exercícios e projetos de desenvolvimento móvel com Java no Android Studio.', 'A collection of mobile development exercises and projects written in Java with Android Studio.'],
@@ -124,6 +128,8 @@ export const copy = {
   hero: ['Desenvolvo aplicações da API à interface, com Java, Spring Boot, React e TypeScript. Na Globo, trabalho com microsserviços e integro IA a produtos em produção.', 'I build applications from API to interface with Java, Spring Boot, React, and TypeScript. At Globo, I work with microservices and integrate AI into production products.'],
   viewProjects: ['Ver projetos', 'View projects'],
   getInTouch: ['Entrar em contato', 'Get in touch'],
+  downloadResume: ['Baixar currículo', 'Download résumé'],
+  resumeLabel: ['Baixar currículo em português (PDF)', 'Download résumé in Portuguese (PDF)'],
   photo: ['Retrato de Ana Carolina Sá', 'Portrait of Ana Carolina Sá'],
   details: ['Ver atividades', 'View responsibilities'],
   hideDetails: ['Recolher atividades', 'Hide responsibilities'],
@@ -148,6 +154,9 @@ export const copy = {
   projectsIntro: ['Pesquisa em IA, automação e aplicações web desenvolvidas de ponta a ponta.', 'AI research, automation, and end-to-end web applications.'],
   filters: ['Filtrar projetos', 'Filter projects'],
   code: ['Ver código', 'View code'],
+  openProject: ['Visitar projeto', 'Visit project'],
+  enlargePreview: ['Ampliar prévia', 'Enlarge preview'],
+  closePreview: ['Fechar prévia', 'Close preview'],
   github: ['Mais projetos no GitHub', 'More projects on GitHub'],
   skillTitle: ['Minha caixa de ferramentas', 'My toolkit'],
   contactTitle: ['Vamos conversar?', 'Let’s talk?'],

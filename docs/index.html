@@ -48,7 +48,8 @@
           <p class="hero-description">Desenvolvo aplicações da API à interface, com Java, Spring Boot, React e TypeScript. Na Globo, trabalho com microsserviços e integro IA a produtos em produção.</p>
           <div class="hero-actions">
             <a class="button primary" href="#projetos">Ver projetos</a>
-            <a class="button secondary" href="#contato">Entrar em contato</a>
+            <a class="button secondary resume-download" href="./assets/curriculo-ana-carolina-sa.pdf" download="curriculo-ana-carolina-sa.pdf" aria-label="Baixar currículo em português (PDF)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>Baixar currículo</a>
+            <a class="quiet-link" href="#contato">Entrar em contato</a>
           </div>
           <div class="hero-meta">
             <span class="location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Rio de Janeiro, BR</span>
@@ -59,9 +60,9 @@
         </div>
         <figure class="portrait">
           <div class="portrait-frame">
-            <img src="./assets/ana-carolina.webp" width="900" height="900" fetchpriority="high" alt="Retrato de Ana Carolina Sá">
+            <img src="./assets/ana-carolina.webp" width="616" height="626" fetchpriority="high" alt="Retrato de Ana Carolina Sá">
           </div>
-          <span class="portrait-spark" aria-hidden="true">✳</span>
+          <span class="portrait-spark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c0 6-2 8-8 8 6 0 8 2 8 8 0-6 2-8 8-8-6 0-8-2-8-8Zm7 14v6m-3-3h6M5 3v4M3 5h4"/></svg></span>
         </figure>
       </div>
     </section>
@@ -90,7 +91,7 @@
         <div class="section-heading"><p class="eyebrow">Experiência</p><h2>Trajetória profissional</h2></div>
         <div class="timeline">
           <article class="job">
-            <span class="job-mark current" aria-hidden="true">g</span>
+            <span class="job-mark"><img src="./assets/globo.svg" alt="" width="76" height="40" loading="lazy"></span>
             <div>
               <div class="job-meta"><h3>Globo</h3><span class="mono">Mai 2025 – Atual</span></div>
               <p class="job-role">Estagiária em Desenvolvimento de Software Full Stack</p>
@@ -102,7 +103,7 @@
               <ul class="tags"><li>Java</li><li>Spring Boot</li><li>React</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>GitLab</li><li>Claude</li><li>Codex</li><li>MCP</li></ul>
             </div>
           </article><article class="job">
-            <span class="job-mark " aria-hidden="true">B</span>
+            <span class="job-mark"><img src="./assets/bndes.svg" alt="" width="76" height="40" loading="lazy"></span>
             <div>
               <div class="job-meta"><h3>BNDES</h3><span class="mono">Jun 2024 – Abr 2025</span></div>
               <p class="job-role">Estagiária em Análise de Sistemas</p>
@@ -126,44 +127,50 @@
           <button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="research" aria-pressed="false">Pesquisa</button><button type="button" data-filter="personal" aria-pressed="false">Pessoal</button><button type="button" data-filter="extension" aria-pressed="false">Extensão</button><button type="button" data-filter="study" aria-pressed="false">Acadêmico</button>
         </div>
         <div class="projects-grid">
-          <article class="project" data-category="research">
-            <div class="project-art art-hanafuda" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="4" width="10" height="16" rx="2"/><path d="m8 6-3.5 1A2 2 0 0 0 3 9.5l2.5 9.8A2 2 0 0 0 8 21l2-.6m4-13v9m-3-4.5h6"/></svg></div></div>
+          <article class="project featured-project" data-category="research">
+            <a class="project-preview" href="./assets/tsuki.webp" data-preview="Tsuki · IA aplicada ao Hanafuda" aria-label="Ampliar prévia · Tsuki · IA aplicada ao Hanafuda">
+      <img src="./assets/tsuki.webp" width="1300" height="748" loading="lazy" alt="Mesa do Tsuki com cartas de Hanafuda e painel de decisões da IA">
+      <span class="preview-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span>
+    </a>
             <div class="project-body">
               <p class="mono project-note">TCC e iniciação científica</p>
-              <h3>IA aplicada ao Hanafuda</h3>
-              <p class="project-description">Plataforma para executar, comparar e avaliar algoritmos de IA em partidas de Hanafuda. O Spring Boot expõe o motor e os agentes via API REST, e a interface visualiza decisões em tempo real.</p>
-              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>REST</li></ul>
-              <a class="text-link" href="https://github.com/accoelhos/hanafuda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3.8a3.3 3.3 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.4-3.7 1.4a13 13 0 0 0-6.7 0C5.7 1.4 4.6 1.8 4.6 1.8a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3.1 9c0 5.1 3.1 6.3 6.1 6.6A3.3 3.3 0 0 0 8.3 18V22"/></svg>Ver código<span class="visually-hidden"> · IA aplicada ao Hanafuda</span></a>
+              <h3>Tsuki · IA aplicada ao Hanafuda</h3>
+              <p class="project-description">Ambiente de pesquisa com partidas de Hanafuda, simulações em lote e visualização das decisões dos agentes. Compara Random, Greedy, Expectiminimax e Monte Carlo Tree Search.</p>
+              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>React</li><li>PostgreSQL</li><li>Spring Security</li><li>JPA / Hibernate</li><li>Zustand</li></ul>
+              <a class="text-link" href="https://tsuki-hanafuda.vercel.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Visitar projeto<span class="visually-hidden"> · Tsuki · IA aplicada ao Hanafuda</span></a>
             </div>
-          </article><article class="project" data-category="personal">
-            <div class="project-art art-finance" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18m-15-5 5-5 4 2 6-7M6 8h2m3-2h2"/></svg></div></div>
+          </article><article class="project featured-project" data-category="personal">
+            <a class="project-preview" href="./assets/quatro-ronrons.webp" data-preview="Quatro Ronrons" aria-label="Ampliar prévia · Quatro Ronrons">
+      <img src="./assets/quatro-ronrons.webp" width="1281" height="820" loading="lazy" alt="Painel do Quatro Ronrons com orçamento e lançamentos fictícios">
+      <span class="preview-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></span>
+    </a>
             <div class="project-body">
               <p class="mono project-note">Dashboard financeiro</p>
               <h3>Quatro Ronrons</h3>
-              <p class="project-description">Painel de orçamento compartilhado com compras parceladas, despesas recorrentes, acertos, filtros e exportação CSV. Usa autenticação e persistência no Supabase.</p>
-              <ul class="tags"><li>React</li><li>Vite</li><li>Supabase</li><li>SQL</li></ul>
-
+              <p class="project-description">Painel de orçamento compartilhado com parcelas, recorrências, acertos e exportação CSV. Usa autenticação no Supabase e políticas de acesso por linha no PostgreSQL para isolar os dados de cada espaço.</p>
+              <ul class="tags"><li>React</li><li>Vite</li><li>Supabase</li><li>PostgreSQL</li><li>Row Level Security</li><li>Playwright</li><li>Vercel</li></ul>
+              <a class="text-link" href="https://quatro-ronrons.vercel.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Visitar projeto<span class="visually-hidden"> · Quatro Ronrons</span></a>
             </div>
           </article><article class="project" data-category="extension">
-            <div class="project-art art-issues" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7 10h6m-3-3v6"/></svg></div></div>
+            <div class="project-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7 10h6m-3-3v6"/></svg></div></div>
             <div class="project-body">
               <p class="mono project-note">Projeto de extensão</p>
               <h3>Portal de Special Issues</h3>
-              <p class="project-description">Portal que agrega chamadas de edições especiais em computação de várias fontes usando web scraping em Python e um back-end em Flask.</p>
-              <ul class="tags"><li>Python</li><li>Flask</li><li>HTML</li><li>CSS</li></ul>
+              <p class="project-description">Portal que agrega chamadas de edições especiais em computação. Usei Selenium e Beautiful Soup na coleta web, pandas no tratamento dos dados e Flask no back-end.</p>
+              <ul class="tags"><li>Python</li><li>Flask</li><li>Web scraping</li><li>Beautiful Soup</li><li>Selenium</li><li>pandas</li></ul>
               <a class="text-link" href="https://github.com/accoelhos/Projeto_SpecialIssues"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3.8a3.3 3.3 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.4-3.7 1.4a13 13 0 0 0-6.7 0C5.7 1.4 4.6 1.8 4.6 1.8a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3.1 9c0 5.1 3.1 6.3 6.1 6.6A3.3 3.3 0 0 0 8.3 18V22"/></svg>Ver código<span class="visually-hidden"> · Portal de Special Issues</span></a>
             </div>
           </article><article class="project" data-category="personal">
-            <div class="project-art art-quiz" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 2 2 5-5m-7 8h8"/></svg></div></div>
+            <div class="project-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m8 11 2 2 5-5m-7 8h8"/></svg></div></div>
             <div class="project-body">
               <p class="mono project-note">Aplicação interativa</p>
               <h3>Quiz de Gestão de Pessoas</h3>
               <p class="project-description">Quiz desenvolvido de ponta a ponta, incluindo interface, regras de negócio, modelagem de dados e integrações. Usei Codex para apoiar a implementação e a depuração.</p>
-              <ul class="tags"><li>JavaScript</li><li>Codex</li></ul>
+              <ul class="tags"><li>Node.js</li><li>Express</li><li>React</li><li>Vite</li><li>Playwright</li><li>Codex</li></ul>
               <a class="text-link" href="https://github.com/accoelhos/Quiz_Gestao_Pessoas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3.8a3.3 3.3 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.4-3.7 1.4a13 13 0 0 0-6.7 0C5.7 1.4 4.6 1.8 4.6 1.8a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3.1 9c0 5.1 3.1 6.3 6.1 6.6A3.3 3.3 0 0 0 8.3 18V22"/></svg>Ver código<span class="visually-hidden"> · Quiz de Gestão de Pessoas</span></a>
             </div>
           </article><article class="project" data-category="study">
-            <div class="project-art art-neural" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="20" cy="12" r="2"/><path d="m6 11 4-5m-4 7 4 5m4-12 4 5m-4 7 4-5M12 7v10"/></svg></div></div>
+            <div class="project-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="20" cy="12" r="2"/><path d="m6 11 4-5m-4 7 4 5m4-12 4 5m-4 7 4-5M12 7v10"/></svg></div></div>
             <div class="project-body">
               <p class="mono project-note">Inteligência computacional</p>
               <h3>Redes neurais e backpropagation</h3>
@@ -172,7 +179,7 @@
               <a class="text-link" href="https://github.com/accoelhos/inteligencia-computacional-backpropagation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3.8a3.3 3.3 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.1-.4-3.7 1.4a13 13 0 0 0-6.7 0C5.7 1.4 4.6 1.8 4.6 1.8a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 3.1 9c0 5.1 3.1 6.3 6.1 6.6A3.3 3.3 0 0 0 8.3 18V22"/></svg>Ver código<span class="visually-hidden"> · Redes neurais e backpropagation</span></a>
             </div>
           </article><article class="project" data-category="study">
-            <div class="project-art art-android" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></div></div>
+            <div class="project-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-card art-shadow"></div><div class="art-card art-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></div></div>
             <div class="project-body">
               <p class="mono project-note">Desenvolvimento móvel</p>
               <h3>Estudos em Android</h3>
@@ -190,7 +197,7 @@
       <div class="wrap">
         <div class="section-heading"><p class="eyebrow">Tecnologias</p><h2>Minha caixa de ferramentas</h2></div>
         <div class="skills-grid">
-          <article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01m4-11h6m-6 11h6"/></svg></span><h3>Back-end</h3><ul class="tags"><li>Java</li><li>Spring Boot</li><li>Python</li><li>Flask</li><li>APIs REST</li><li>Microsserviços</li><li>Integração entre serviços</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></span><h3>Front-end</h3><ul class="tags"><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Dashboards</li><li>Interfaces responsivas</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c0 6-2 8-8 8 6 0 8 2 8 8 0-6 2-8 8-8-6 0-8-2-8-8Zm7 14v6m-3-3h6M5 3v4M3 5h4"/></svg></span><h3>IA generativa</h3><ul class="tags"><li>LLMs</li><li>Agentes de IA</li><li>Claude</li><li>Codex</li><li>MCP</li><li>Desenvolvimento assistido por IA</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg></span><h3>Dados e automação</h3><ul class="tags"><li>SQL</li><li>Bancos relacionais</li><li>JSON</li><li>Power BI</li><li>Excel</li><li>VBA</li><li>Web scraping</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 7v10m0-4h5a7 7 0 0 0 7-5"/></svg></span><h3>Engenharia</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>GitLab</li><li>Debugging</li><li>Análise de causa raiz</li><li>Refatoração</li><li>Scrum</li><li>Kanban</li></ul></article>
+          <article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01m4-11h6m-6 11h6"/></svg></span><h3>Back-end</h3><ul class="tags"><li>Java</li><li>Spring Boot</li><li>Node.js</li><li>Express</li><li>Python</li><li>Flask</li><li>APIs REST</li><li>Spring Security</li><li>JPA / Hibernate</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></span><h3>Front-end</h3><ul class="tags"><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Vite</li><li>React Router</li><li>Zustand</li><li>Interfaces responsivas</li><li>Dashboards</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="20" cy="12" r="2"/><path d="m6 11 4-5m-4 7 4 5m4-12 4 5m-4 7 4-5M12 7v10"/></svg></span><h3>Arquitetura e mensageria</h3><ul class="tags"><li>Microsserviços</li><li>RabbitMQ</li><li>Filas de mensagens</li><li>Processamento assíncrono</li><li>Integração entre serviços</li><li>Arquitetura em camadas</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c0 6-2 8-8 8 6 0 8 2 8 8 0-6 2-8 8-8-6 0-8-2-8-8Zm7 14v6m-3-3h6M5 3v4M3 5h4"/></svg></span><h3>IA aplicada</h3><ul class="tags"><li>LLMs</li><li>Agentes de IA</li><li>Claude</li><li>Codex</li><li>MCP</li><li>Expectiminimax</li><li>Monte Carlo Tree Search</li><li>Simulação em lote</li><li>Desenvolvimento assistido por IA</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg></span><h3>Dados e automação</h3><ul class="tags"><li>SQL</li><li>PostgreSQL</li><li>Supabase</li><li>Row Level Security</li><li>Firebase Authentication</li><li>Web scraping</li><li>Beautiful Soup</li><li>Selenium</li><li>pandas</li><li>JSON</li><li>Power BI</li><li>Excel</li><li>VBA</li></ul></article><article class="skill"><span class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 7v10m0-4h5a7 7 0 0 0 7-5"/></svg></span><h3>Engenharia</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>GitLab</li><li>Vercel</li><li>GitHub Pages</li><li>Playwright</li><li>Testes automatizados</li><li>Debugging</li><li>Análise de causa raiz</li><li>Refatoração</li><li>Scrum</li><li>Kanban</li></ul></article>
         </div>
       </div>
     </section>
@@ -202,10 +209,18 @@
         <div class="contact-actions">
           <a class="button primary" href="mailto:anacarolina.sacoelho@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Enviar e-mail</a>
           <a class="button secondary" href="https://www.linkedin.com/in/anacarolinasa/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7m0-10v.1m4 10v-7m0 3a2.5 2.5 0 0 1 5 0v4"/></svg> LinkedIn</a>
+          <a class="button secondary resume-download" href="./assets/curriculo-ana-carolina-sa.pdf" download="curriculo-ana-carolina-sa.pdf" aria-label="Baixar currículo em português (PDF)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>Baixar currículo</a>
         </div>
       </div>
     </section>
   </main>
+  <dialog class="preview-dialog" aria-labelledby="preview-title">
+    <div class="preview-header">
+      <h2 id="preview-title"></h2>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="Fechar prévia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+    </div>
+    <img alt="">
+  </dialog>
   <footer>
     <div class="wrap footer-inner">
       <span class="footer-signature"><span class="brand-mark" aria-hidden="true">ac<span>.</span></span> Ana Carolina Sá</span>
