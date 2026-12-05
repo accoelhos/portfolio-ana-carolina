@@ -1,0 +1,160 @@
+export const profile = {
+  name: 'Ana Carolina Sá',
+  github: 'https://github.com/accoelhos',
+  linkedin: 'https://www.linkedin.com/in/anacarolinasa/',
+  email: 'anacarolina.sacoelho@gmail.com',
+};
+
+export const skills = [
+  { icon: 'server', title: ['Back-end', 'Back end'], items: ['Java', 'Spring Boot', 'Python', 'Flask', ['APIs REST', 'REST APIs'], ['Microsserviços', 'Microservices'], ['Integração entre serviços', 'Service integration']] },
+  { icon: 'layout', title: ['Front-end', 'Front end'], items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Dashboards', ['Interfaces responsivas', 'Responsive interfaces']] },
+  { icon: 'spark', title: ['IA generativa', 'Generative AI'], items: ['LLMs', ['Agentes de IA', 'AI agents'], 'Claude', 'Codex', 'MCP', ['Desenvolvimento assistido por IA', 'AI-assisted development']] },
+  { icon: 'data', title: ['Dados e automação', 'Data & automation'], items: ['SQL', ['Bancos relacionais', 'Relational databases'], 'JSON', 'Power BI', 'Excel', 'VBA', 'Web scraping'] },
+  { icon: 'git', title: ['Engenharia', 'Engineering'], items: ['Git', 'GitHub', 'GitLab', 'Debugging', ['Análise de causa raiz', 'Root cause analysis'], ['Refatoração', 'Refactoring'], 'Scrum', 'Kanban'] },
+];
+
+export const experience = [
+  {
+    company: 'Globo',
+    initials: 'g',
+    dates: ['Mai 2025 – Atual', 'May 2025 – Present'],
+    role: ['Estagiária em Desenvolvimento de Software Full Stack', 'Full-Stack Software Engineering Intern'],
+    summary: [
+      'Desenvolvo e sustento a Central de Distribuição, plataforma em microsserviços que gerencia reservas de merchandising e seu fluxo de inclusão nos roteiros da programação.',
+      'I build and maintain Central de Distribuição, a microservices platform that manages product placement bookings and their inclusion in broadcast scripts.',
+    ],
+    items: [
+      ['Desenvolvo APIs REST em Java e Spring Boot, incluindo regras de negócio, contratos entre serviços e persistência.', 'I build REST APIs with Java and Spring Boot, including business rules, service contracts, and persistence.'],
+      ['Integro o Checking à Aura, IA de análise de vídeo que valida a exibição de merchandising por marca, horário e ocorrência usando dados JSON.', 'I integrate Checking with Aura, a video analysis AI that validates product placements by brand, time, and occurrence using JSON data.'],
+      ['Evoluo o Autoroteiro, pipeline de liberação, distribuição e exportação de roteiros para TV aberta, Pay TV e canais internacionais, com rastreamento por etapa.', 'I improve Autoroteiro, a pipeline that releases, distributes, and exports scripts for free-to-air, pay TV, and international channels, with tracking for each stage.'],
+      ['Desenvolvo o Dashboard Gerencial com React e TypeScript e integro a Aria, agente que identifica pendências em roteiros e recomenda ações. Também mantenho o Cockpit do Roteiro.', 'I build the management dashboard in React and TypeScript and integrate Aria, an agent that identifies unresolved script issues and recommends actions. I also maintain the script operations dashboard.'],
+      ['Investigo incidentes, corrijo bugs e refatoro código com apoio de Claude, Codex e MCP. Participo de planejamento, refinamento e dailies no squad Scrum.', 'I investigate incidents, fix bugs, and refactor code using Claude, Codex, and MCP. I take part in planning, refinement, and daily meetings on a Scrum team.'],
+    ],
+    stack: ['Java', 'Spring Boot', 'React', 'TypeScript', 'JavaScript', 'SQL', 'GitLab', 'Claude', 'Codex', 'MCP'],
+  },
+  {
+    company: 'BNDES',
+    initials: 'B',
+    dates: ['Jun 2024 – Abr 2025', 'Jun 2024 – Apr 2025'],
+    role: ['Estagiária em Análise de Sistemas', 'Systems Analysis Intern'],
+    summary: [
+      'Desenvolvi consultas, automações e dashboards para apoiar decisões e acompanhar indicadores da área.',
+      'I built queries, automations, and dashboards to support decisions and track team metrics.',
+    ],
+    items: [
+      ['Usei SQL e Excel para extrair, tratar e analisar dados.', 'I used SQL and Excel to extract, clean, and analyze data.'],
+      ['Automatizei rotinas manuais com VBA.', 'I automated manual routines with VBA.'],
+      ['Criei dashboards no Power BI para monitorar indicadores.', 'I created Power BI dashboards to monitor metrics.'],
+    ],
+    stack: ['SQL', 'Excel', 'VBA', 'Power BI'],
+  },
+];
+
+export const projectCategories = {
+  all: ['Todos', 'All'],
+  research: ['Pesquisa', 'Research'],
+  personal: ['Pessoal', 'Personal'],
+  extension: ['Extensão', 'Outreach'],
+  study: ['Acadêmico', 'Academic'],
+};
+
+export const projects = [
+  {
+    key: 'hanafuda', category: 'research', icon: 'cards',
+    title: ['IA aplicada ao Hanafuda', 'AI for Hanafuda'],
+    note: ['TCC e iniciação científica', 'Capstone and undergraduate research'],
+    description: ['Plataforma para executar, comparar e avaliar algoritmos de IA em partidas de Hanafuda. O Spring Boot expõe o motor e os agentes via API REST, e a interface visualiza decisões em tempo real.', 'A full-stack platform to run, compare, and evaluate AI algorithms in Hanafuda matches. Spring Boot exposes the game engine and agents through a REST API, while the interface displays decisions in real time.'],
+    stack: ['Java', 'Spring Boot', 'REST'],
+    url: 'https://github.com/accoelhos/hanafuda',
+  },
+  {
+    key: 'finance', category: 'personal', icon: 'chart',
+    title: 'Quatro Ronrons',
+    note: ['Dashboard financeiro', 'Personal finance dashboard'],
+    description: ['Painel de orçamento compartilhado com compras parceladas, despesas recorrentes, acertos, filtros e exportação CSV. Usa autenticação e persistência no Supabase.', 'A shared budgeting dashboard with installments, recurring expenses, settlements, filters, and CSV export. Authentication and persistence run on Supabase.'],
+    stack: ['React', 'Vite', 'Supabase', 'SQL'],
+  },
+  {
+    key: 'issues', category: 'extension', icon: 'search',
+    title: ['Portal de Special Issues', 'Special Issues Portal'],
+    note: ['Projeto de extensão', 'University outreach project'],
+    description: ['Portal que agrega chamadas de edições especiais em computação de várias fontes usando web scraping em Python e um back-end em Flask.', 'A portal that gathers calls for computer science special issues from multiple sources using Python web scraping and a Flask back end.'],
+    stack: ['Python', 'Flask', 'HTML', 'CSS'],
+    url: 'https://github.com/accoelhos/Projeto_SpecialIssues',
+  },
+  {
+    key: 'quiz', category: 'personal', icon: 'check',
+    title: ['Quiz de Gestão de Pessoas', 'People Management Quiz'],
+    note: ['Aplicação interativa', 'Interactive application'],
+    description: ['Quiz desenvolvido de ponta a ponta, incluindo interface, regras de negócio, modelagem de dados e integrações. Usei Codex para apoiar a implementação e a depuração.', 'An end-to-end quiz application covering the interface, business rules, data modeling, and integrations. I used Codex to support implementation and debugging.'],
+    stack: ['JavaScript', 'Codex'],
+    url: 'https://github.com/accoelhos/Quiz_Gestao_Pessoas',
+  },
+  {
+    key: 'neural', category: 'study', icon: 'nodes',
+    title: ['Redes neurais e backpropagation', 'Neural networks and backpropagation'],
+    note: ['Inteligência computacional', 'Computational intelligence'],
+    description: ['Trabalho acadêmico em Python sobre redes neurais e aprendizado via retropropagação.', 'An academic Python project exploring neural networks and learning through backpropagation.'],
+    stack: ['Python', ['Redes neurais', 'Neural networks']],
+    url: 'https://github.com/accoelhos/inteligencia-computacional-backpropagation',
+  },
+  {
+    key: 'android', category: 'study', icon: 'phone',
+    title: ['Estudos em Android', 'Android studies'],
+    note: ['Desenvolvimento móvel', 'Mobile development'],
+    description: ['Coleção de exercícios e projetos de desenvolvimento móvel com Java no Android Studio.', 'A collection of mobile development exercises and projects written in Java with Android Studio.'],
+    stack: ['Java', 'Android Studio'],
+    url: 'https://github.com/accoelhos/Android-Studio-Projects',
+  },
+];
+
+export const copy = {
+  title: ['Ana Carolina Sá | Desenvolvedora Full Stack', 'Ana Carolina Sá | Full-Stack Developer'],
+  description: ['Portfólio de Ana Carolina Sá. Desenvolvimento Full Stack com Java, Spring Boot, React e TypeScript, microsserviços e IA generativa.', 'Ana Carolina Sá’s portfolio. Full-stack development with Java, Spring Boot, React and TypeScript, microservices, and generative AI.'],
+  home: ['Início', 'Home'],
+  navigation: ['Navegação principal', 'Main navigation'],
+  skip: ['Pular para o conteúdo', 'Skip to content'],
+  menu: ['Abrir menu', 'Open menu'],
+  about: ['Sobre', 'About'],
+  work: ['Experiência', 'Experience'],
+  project: ['Projetos', 'Projects'],
+  skills: ['Tecnologias', 'Skills'],
+  contact: ['Contato', 'Contact'],
+  career: ['Desenvolvedora Full Stack', 'Full-Stack Developer'],
+  hero: ['Desenvolvo aplicações da API à interface, com Java, Spring Boot, React e TypeScript. Na Globo, trabalho com microsserviços e integro IA a produtos em produção.', 'I build applications from API to interface with Java, Spring Boot, React, and TypeScript. At Globo, I work with microservices and integrate AI into production products.'],
+  viewProjects: ['Ver projetos', 'View projects'],
+  getInTouch: ['Entrar em contato', 'Get in touch'],
+  photo: ['Retrato de Ana Carolina Sá', 'Portrait of Ana Carolina Sá'],
+  details: ['Ver atividades', 'View responsibilities'],
+  hideDetails: ['Recolher atividades', 'Hide responsibilities'],
+  companyLocation: 'Rio de Janeiro, BR',
+  aboutTitle: ['Da API à operação', 'From API to operations'],
+  aboutText: [
+    'Na Globo, atuo no fluxo de merchandising e roteiros da programação. Desenvolvo serviços, construo dashboards para as equipes de operação e integro agentes de IA a fluxos que precisam ser acompanhados e sustentados em produção.',
+    'At Globo, I work on the product placement and broadcast script workflow. I build services and operations dashboards, and integrate AI agents into workflows that need monitoring and support in production.',
+  ],
+  aboutMore: [
+    'Minha experiência no BNDES conecta engenharia a análise de dados e automação. Na pesquisa acadêmica, uso jogos como ambiente para comparar como diferentes algoritmos de IA tomam decisões.',
+    'My experience at BNDES connects engineering with data analysis and automation. In academic research, I use games as a setting for comparing how AI algorithms make decisions.',
+  ],
+  education: ['Formação', 'Education'],
+  degree: ['Bacharelado em Ciência da Computação', 'BSc in Computer Science'],
+  school: 'Universidade Federal de Ciência e Inovação (UFCI)',
+  degreeDates: ['Ago 2022 – Dez 2026 · previsão', 'Aug 2022 – Dec 2026 · expected'],
+  languages: ['Idiomas', 'Languages'],
+  languageLevels: [['Português nativo', 'Inglês avançado', 'Espanhol intermediário'], ['Native Portuguese', 'Advanced English', 'Intermediate Spanish']],
+  workTitle: ['Trajetória profissional', 'Professional experience'],
+  projectsTitle: ['Projetos selecionados', 'Selected projects'],
+  projectsIntro: ['Pesquisa em IA, automação e aplicações web desenvolvidas de ponta a ponta.', 'AI research, automation, and end-to-end web applications.'],
+  filters: ['Filtrar projetos', 'Filter projects'],
+  code: ['Ver código', 'View code'],
+  github: ['Mais projetos no GitHub', 'More projects on GitHub'],
+  skillTitle: ['Minha caixa de ferramentas', 'My toolkit'],
+  contactTitle: ['Vamos conversar?', 'Let’s talk?'],
+  contactText: ['Estou no Rio de Janeiro. Se quiser conversar sobre trabalho, pesquisa ou colaboração, fale comigo por e-mail ou pelo LinkedIn.', 'I’m based in Rio de Janeiro. Reach out by email or LinkedIn to talk about work, research, or collaboration.'],
+  email: ['Enviar e-mail', 'Send an email'],
+  themeDark: ['Ativar modo escuro', 'Turn on dark mode'],
+  themeLight: ['Ativar modo claro', 'Turn on light mode'],
+  switchLanguage: ['Read in English', 'Ler em português'],
+  toTop: ['Voltar ao início', 'Back to top'],
+};
